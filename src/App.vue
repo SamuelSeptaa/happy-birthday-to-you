@@ -2,7 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 
 // Target waktu buka: 19 Desember 2026, pukul 00:00 WIB (UTC+07:00)
-const UNLOCK_AT = '2026-12-19T00:00:00+07:00'
+const UNLOCK_AT = '2026-12-11T00:00:00+07:00'
 const unlockTimestamp = Date.parse(UNLOCK_AT)
 const nowMs = ref(Date.now())
 let countdownInterval = null
